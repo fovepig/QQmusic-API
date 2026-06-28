@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+*.log
+packages/web/data/device.json
+packages/web/data/*.sqlite3
+.DS_Store
